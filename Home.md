@@ -1,5 +1,5 @@
 # Welcome to the Setup wiki!
-
+https://bit.ly/2LEASLL
 ***
 
 ## SOFTWARE
