@@ -10,6 +10,7 @@
 > 1. [netbeans-8.2-windows.exe](http://cazucito.com/xlinks/software/editors/netbeans-8.2-windows.exe)
 > 2. [jdk-8u171-nb-8_2-windows-x64.exe](http://cazucito.com/xlinks/software/editors/jdk-8u171-nb-8_2-windows-x64.exe)
 > 3. [npp.7.5.7.Installer.x64.exe](http://cazucito.com/xlinks/software/editors/npp.7.5.7.Installer.x64.exe)
+> 4. [sqldeveloper-18.2.0.183.1748-x64](http://cazucito.com/xlinks/software/editors/sqldeveloper-18.2.0.183.1748-x64.zip)
 * VNC TOOLS
 > 1. [tigervnc-1.9.80.exe](http://cazucito.com/xlinks/software/net/tigervnc-1.9.80.exe)
 > 2. [tigervnc64-1.9.80.exe](http://cazucito.com/xlinks/software/net/tigervnc64-1.9.80.exe)
